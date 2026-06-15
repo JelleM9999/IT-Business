@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT &amp; Business — Studiegids</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-logo">IT&amp;B</div>
+      <div>
+        <div class="brand-title">IT &amp; Business</div>
+        <div class="brand-sub">Interactieve studiegids</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav" id="sidebarNav"></nav>
+    <div class="sidebar-footer">UCLL &mdash; Jaar 1</div>
+  </aside>
+
+  <!-- MAIN LAYOUT -->
+  <div class="layout-right">
+    <header class="top-bar">
+      <button class="hamburger" id="hamburger" aria-label="Menu openen">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="tab-bar" id="tabBar">
+        <button class="tab active" data-tab="summary">&#128214; Samenvatting</button>
+        <button class="tab" data-tab="quiz">&#10067; Oefenvragen</button>
+      </div>
+    </header>
+
+    <main class="content" id="contentArea">
+      <div class="chapter-hero" id="chapterHero">
+        <div class="hero-tag" id="heroTag"></div>
+        <h1 id="heroTitle"></h1>
+        <p class="hero-desc" id="heroDesc"></p>
+        <div class="hero-meta" id="heroMeta"></div>
+      </div>
+
+      <div id="summaryPanel" class="panel"></div>
+
+      <div id="quizPanel" class="panel hidden">
+        <div id="quizScoreBar" class="quiz-score-bar"></div>
+        <div id="quizQuestions"></div>
+        <div class="quiz-actions" id="quizActions">
+          <button class="btn-reset" id="resetQuizBtn">&#8635; Opnieuw proberen</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="overlay hidden" id="overlay"></div>
+  <script src="app.js"></script>
+</body>
+</html>
